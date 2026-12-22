@@ -4,7 +4,7 @@ An [Agent Skill](https://agentskills.io) that helps AI agents build, audit and c
 
 > **Unofficial.** This is an independent English summary. NAITS did not write, review or endorse it. The [Arabic guide](https://naits.gov.sy/announcements/12) prevails, and passing this checklist is not NAITS approval.
 
-[بالعربية](#بالعربية)
+Arabic: [بالعربية](#بالعربية)
 
 ## Install
 
@@ -62,7 +62,7 @@ It can't see hosting contracts, backups or staff access from outside, so it asks
 
 ## Source and corrections
 
-*دليل الإجراءات الاسترشادية لتطوير مواقع ومنصات الويب الحكومية*, 3rd edition, announced on 1 November 2025. The guide is not included here; download it from [NAITS](https://naits.gov.sy/announcements/12). `SKILL.md` records the exact PDF the summary was checked against.
+The source is the 3rd edition of *دليل الإجراءات الاسترشادية لتطوير مواقع ومنصات الويب الحكومية*, announced on 1 November 2025. The guide is not included here; download it from [NAITS](https://naits.gov.sy/announcements/12). `SKILL.md` records the exact PDF the summary was checked against.
 
 Found a mistake or a newer edition? [Open an issue](https://github.com/totti786/naits-gov-website-guidelines/issues) with the section number and the Arabic text.
 
